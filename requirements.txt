@@ -1,0 +1,12 @@
+# 表格比对&整理工具依赖库
+# pandas：用于表格数据的读取、处理和分析
+pandas>=1.3.0
+# openpyxl：用于Excel文件的读写及图片提取/插入操作（核心依赖）
+openpyxl>=3.0.0
+
+# 说明：
+# 1. tkinter 是Python标准库（通常随Python安装自带），无需额外安装
+#    - Windows/macOS：Python默认包含tkinter
+#    - Linux：需手动安装系统包（如Debian/Ubuntu：sudo apt-get install python3-tk）
+# 2. os/threading/time/copy 均为Python内置标准库，无需安装
+# 3. 版本号建议：>=指定版本可保证兼容性，也可根据实际环境调整为具体版本（如pandas==2.0.3）
